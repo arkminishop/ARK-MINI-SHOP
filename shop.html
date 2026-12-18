@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARK Mini Shop - Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="logo">Adom<span>Mart</span></a>
+    <button id="menuBtn" aria-label="Toggle menu">☰</button>
+    <ul id="navLinks" class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><button id="themeBtn">🌙 Dark Mode</button></li>
+      <li><a href="shop.html">🛒 Cart (<span id="cartCount">0</span>)</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h1 class="page-title">Shop All Products</h1>
+
+  <div class="filters">
+    <label for="search">Search:</label>
+    <input type="text" id="search" placeholder="Search rice, milk...">
+    <label for="category">Category:</label>
+    <select id="category">
+      <option value="all">All</option>
+      <option value="food">Food</option>
+      <option value="drinks">Drinks</option>
+      <option value="household">Household</option>
+    </select>
+  </div>
+
+  <section id="productGrid" class="grid">
+    <article class="card" data-category="food" data-name="Jasmine Rice 5kg">
+      <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=500" alt="Bag of jasmine rice 5kg">
+      <h2>Jasmine Rice 5kg</h2><p>Food • GH₵ 120</p>
+      <button class="btn add-btn">Add to Cart</button>
+    </article>
+
+    <article class="card" data-category="drinks" data-name="Malt Drink Pack">
+      <img src="https://images.unsplash.com/photo-1625772452859-1c03d5bf1137?w=500" alt="Pack of malt drinks">
+      <h2>Malt Drink Pack</h2><p>Drinks • GH₵ 85</p>
+      <button class="btn add-btn">Add to Cart</button>
+    </article>
+
+    <article class="card" data-category="food" data-name="Groundnut Oil 2L">
+      <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=500" alt="Bottle of groundnut cooking oil">
+      <h2>Groundnut Oil 2L</h2><p>Food • GH₵ 95</p>
+      <button class="btn add-btn">Add to Cart</button>
+    </article>
+
+    <article class="card" data-category="household" data-name="Washing Powder">
+      <img src="https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?w=500" alt="Pack of washing powder">
+      <h2>Washing Powder</h2><p>Household • GH₵ 45</p>
+      <button class="btn add-btn">Add to Cart</button>
+    </article>
+
+    <article class="card" data-category="drinks" data-name="Bottled Water 12 Pack">
+      <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500" alt="Pack of bottled water">
+      <h2>Bottled Water 12 Pack</h2><p>Drinks • GH₵ 60</p>
+      <button class="btn add-btn">Add to Cart</button>
+    </article>
+
+    <article class="card" data-category="household" data-name="Toilet Tissue 12 Rolls">
+      <img src="https://images.unsplash.com/photo-1584553421349-3557471bed79?w=500" alt="Pack of toilet tissue rolls">
+      <h2>Toilet Tissue 12 Rolls</h2><p>Household • GH₵ 70</p>
+      <button class="btn add-btn">Add to Cart</button>
+    </article>
+  </section>
+  <p id="noResult" class="error" style="display:none;">No product found.</p>
+</main>
+
+<footer><p>&copy; 2026 ARK SHOP, Kumasi. |Phone: 0501118878 | Email: adofokramsis@gmail.com </p></footer>
+<script src="script.js"></script>
+</body>
+</html>

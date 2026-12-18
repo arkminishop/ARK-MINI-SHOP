@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARK SHOP - Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="logo">ARK<span>SHOP</span></a>
+    <button id="menuBtn" aria-label="Toggle menu">☰</button>
+    <ul id="navLinks" class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><button id="themeBtn">🌙 Dark Mode</button></li>
+      <li><a href="shop.html">🛒 Cart (<span id="cartCount">0</span>)</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>ARK SHOP - Fresh, Affordable, Close to You</h1>
+    <p>Your trusted local shop in Kumasi - groceries, drinks, toiletries & more.</p>
+    <a href="shop.html" class="btn">Shop Now</a>
+  </section>
+
+  <section class="features">
+    <article><h2>🚚 Fast Delivery</h2><p>Same-day delivery in Kumasi.</p></article>
+    <article><h2>💰 Fair Prices</h2><p>No wahala prices, everyday low.</p></article>
+    <article><h2>📞 Order on WhatsApp</h2><p>Call / WhatsApp: 0501118878<br>Email: adofokramsis@gmail.com</p></article>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us / Order</h2>
+    <p>Phone: <a href="tel:0501118878">0501118878</a> | Email: <a href="mailto:adofokramsis@gmail.com">adofokramsis@gmail.com</a></p>
+    <form id="contactForm" novalidate>
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" placeholder="0501118878" required>
+
+      <label for="message">What do you want to buy?</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <p id="formError" class="error"></p>
+      <button type="submit" class="btn">Send Order</button>
+      <p id="formSuccess" class="success"></p>
+    </form>
+  </section>
+</main>
+
+<footer><p>&copy; 2026 ARK SHOP, Kumasi | Phone: 0501118878 | Email: adofokramsis@gmail.com</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
